@@ -1,1 +1,2 @@
 123456
+These are 1 to 6 numbers.
